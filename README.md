@@ -5,7 +5,7 @@ This project simulates a real-time food delivery analytics system using PostgreS
 
 The objective was to derive actionable insights into:
 
-Restaurant performance
-User behavior patterns
-Cuisine popularity
-Sales trends across time and geography
+Restaurant performance,
+ User behavior patterns,
+ Cuisine popularity,
+ Sales trends across time and geography
